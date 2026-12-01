@@ -23,30 +23,57 @@ We study whether top-pair production with missing transverse momentum can probe 
 \section{Introduction}
 \label{sec:introduction}
 
-In an extended recoil window with an exposure of $2.84$ tonne yr, the
-LUX-ZEPLIN (LZ) Collaboration reported a candidate consistent with a
-nuclear recoil energy of $E_R=248\pm23_{\rm stat}\pm23_{\rm syst}$ keV.
-Across the models tested by LZ, the excess over the background-only
-hypothesis had a global significance of $2.6\sigma$ and a maximum local
-significance of $3.4\sigma$. In exothermic scattering, the heavier dark
-state releases energy as it transitions to the lighter state. Dark
-matter with a mass of tens of GeV can therefore produce energetic
-nuclear recoils. Gemmell, Hooper, and Krnjaic studied this mechanism and
-the Galactic Center gamma-ray excess using a flavor-universal quark
-vector current. We use their exothermic benchmark to set a reference
-yield for our study of xenon recoils, thermal freeze-out, and LHC
-signatures. \cite{lz2026,gemmell2026}
+The LUX-ZEPLIN (LZ) Collaboration reported a candidate nuclear recoil
+near 248 keV in its extended-energy search with an exposure of $2.84$
+tonne yr. The reconstructed recoil energy is
+$E_R=248\pm23_{\rm stat}\pm23_{\rm syst}$ keV. Across the models tested
+by LZ, the excess over the background-only hypothesis had a global
+significance of $2.6\sigma$ and a maximum local significance of
+$3.4\sigma$. \cite{lz2026} An exothermic transition between two dark
+matter states can release enough internal energy to produce a recoil
+of this size for dark matter with a mass of tens of GeV. We use the
+flavor-universal vector benchmark of Gemmell, Hooper, and Krnjaic to
+set a reference xenon recoil yield. Their study also considered the
+Galactic Center gamma-ray excess. \cite{gemmell2026}
 
-The quark flavor structure connects this recoil interpretation to collider production. In a mass-weighted vector model, the up- and down-quark currents determine the leading coherent nuclear response, while the top coupling can produce a mediator in association with a top-quark pair at tree level. Earlier work studied loop-induced and top-associated production of top-philic vector mediators. Du, Huang, and Xie instead considered endothermic scattering in a gauge-complete leptophobic $U(1)_B$ model with a TeV-scale benchmark whose invisible two-body decay is closed. We focus on lighter mediators with open invisible decays and ask whether the recoil-yield and thermal-abundance conditions leave parameters that can be tested through $t\bar t+\mathrm{MET}$, where MET denotes missing transverse momentum. \cite{cox2016,du2026}
+We consider a spin-1 mediator with mass-weighted quark couplings and
+an off-diagonal coupling to pseudo-Dirac dark matter. The up- and
+down-quark vector currents set the leading coherent nuclear response,
+while the enhanced top coupling drives tree-level production in
+association with a top-quark pair. This flavor structure motivates a
+collider test of the parameters selected by the recoil yield and the
+thermal relic abundance. Earlier work studied loop-induced and
+top-associated production of top-philic vector mediators.
+\cite{cox2016} Du, Huang, and Xie considered endothermic scattering in
+a gauge-complete leptophobic $U(1)_B$ model with a TeV-scale benchmark
+whose invisible two-body decay is closed. \cite{du2026} We focus on
+lighter mediators with open invisible decays and test them through
+$t\bar t+\mathrm{MET}$, where MET denotes missing transverse momentum.
 
-We solve the recoil and relic conditions at fixed mediator mass and top coupling and reconstruct the all-hadronic top-pair signal. The main result is its median expected sensitivity in a 15-bin approximation to the CMS category. We examine the turnover with coupling and the dependence on template statistics, the thermal-abundance measurement, and perturbative scales. The monojet analysis uses a separate physical grid and a different public likelihood input; its methods, limits, and validation are collected in Appendix A. The two channels are not statistically combined.
+At each mediator mass and top coupling, we solve the reference
+recoil-yield and thermal-abundance conditions for the dark matter mass
+and transition coupling. We estimate the median expected sensitivity
+of the CMS all-hadronic $t\bar t+\mathrm{MET}$ category on the resulting
+on-shell branch, using a 15-bin approximation to its missing-momentum
+projection. For light mediators, a decreasing invisible branching
+fraction can offset the increase in the production rate and weaken
+the sensitivity at large top coupling. We examine this turnover and
+the dependence on template statistics, the thermal-abundance
+measurement, and perturbative scales. The supplementary monojet
+analysis uses a separate physical grid and a different public
+likelihood input; its methods, limits, and validation are collected
+in Appendix A. The two channels are not statistically combined.
 
 \section{Effective model}
 \label{sec:model}
 
-We take $m_1=m_\chi$ and $m_2=m_\chi+\Delta m$. A spin-1 mediator
-$V_\mu$ couples to the off-diagonal vector current of the two dark
-states. The benchmark interaction in the electroweak-broken basis is
+The pseudo-Dirac dark sector contains two Majorana mass eigenstates,
+$\chi_1$ and $\chi_2$. We denote the lighter-state mass by
+$m_1=m_\chi$ and the positive mass splitting by $\Delta m$, so that
+$m_2=m_\chi+\Delta m$. A spin-1 mediator $V_\mu$, with mass $M_V$ and
+total decay width $\Gamma_V$, couples to quark vector currents and to
+the off-diagonal vector current of the two dark states. The benchmark
+interaction in the electroweak-broken basis is
 
 \begin{equation}
 \label{eq:interaction}
@@ -54,12 +81,18 @@ states. The benchmark interaction in the electroweak-broken basis is
 +i\frac{g_\chi}{2}\bar\chi_1\gamma^\mu\chi_2\right].
 \end{equation}
 
-Here $g_{Vq}=g_t\widehat m_q/(172\,\mathrm{GeV})$. In the order
-$(u,d,s,c,b,t)$, the reference masses $\widehat m_q$ are
-$(0.0022,0.0047,0.096,1.27,4.18,172)$ GeV.
+Here $g_{Vq}$ is the dimensionless vector coupling to quark flavor
+$q$. The parameter $g_t$ sets the top-quark coupling, and $g_\chi$
+sets the dark transition vertex, whose magnitude is $g_\chi/2$ in
+our convention. We fix the relative quark couplings through
+$g_{Vq}=g_t\widehat m_q/(172\,\mathrm{GeV})$, where $\widehat m_q$
+are reference masses used to specify the flavor weights. In the
+order $(u,d,s,c,b,t)$, these masses are
+$(0.0022,0.0047,0.096,1.27,4.18,172)$ GeV. The same flavor prescription
+suppresses the light-quark couplings relevant for nuclear recoils and
+enhances the top coupling relevant for associated production.
 
-At zero mixing, $g_t$ is the coefficient of the $Vt\bar t$ vertex, and
-the dark transition coupling has magnitude $g_\chi/2$. We adopt
+At zero mixing, $g_{Vt}=g_t$. We adopt
 $g_{Vq}\propto\widehat m_q$ in an effective model for the electroweak
 broken phase. The reference masses $\widehat m_q$ fix the ratios of
 quark couplings. A complete $U(1)_X$ theory would also specify the
@@ -69,9 +102,16 @@ up- and down-type members of a left-handed weak doublet require
 electroweak-breaking operators or additional mixing.
 \cite{kahlhoefer2016,deramo2016}
 
-The off-diagonal vector interaction converts the heavier state into the lighter one in nuclear scattering and produces the two states together at colliders. The present local excited fraction is fixed to $f_2=0.5$ and the splitting to $\Delta m=1$ MeV. We use $\rho_\chi=0.3\ \mathrm{GeV\,cm^{-3}}$ and halo speeds $v_0=238$, $v_E=254$, and $v_{\rm esc}=544\ \mathrm{km\,s^{-1}}$.
-
-The primary top-pair scan uses $20\le M_V\le200$ GeV, $0.1\le g_t\le\sqrt{4\pi}$, and $0<g_\chi\le\sqrt{4\pi}$. The dark mass is solved in $8~\mathrm{GeV}\le m_\chi\le\min(47.8~\mathrm{GeV},M_V/2)$. Retained roots satisfy $\Gamma_V/M_V<0.03$ and $M_V-m_1-m_2\ge5\Gamma_V$. These coupling bounds define the scan; the largest couplings require higher-order uncertainty estimates. The supplementary monojet grid has different bounds, specified in Appendix A.
+The off-diagonal vector interaction converts the heavier state into
+the lighter one in nuclear scattering and produces the two states
+together at colliders. We denote the present local number fraction
+in the heavier state by $f_2=n_2/(n_1+n_2)$ and fix $f_2=0.5$ and
+$\Delta m=1$ MeV. The total local dark matter mass density is
+$\rho_\chi=0.3\ \mathrm{GeV\,cm^{-3}}$. The halo model uses the most
+probable Galactic-frame speed $v_0$, the Earth's speed relative to
+the halo $v_E$, and the Galactic escape speed $v_{\rm esc}$. We take
+$v_0=238$, $v_E=254$, and
+$v_{\rm esc}=544\ \mathrm{km\,s^{-1}}$.
 
 The model is an effective description in the electroweak-broken phase. Additional matching operators or new particles can change the recoil amplitude, the width, or annihilation channels. Charged-current single-top production also depends on electroweak cancellations and is retained only as an exploratory calculation in Appendix C. \cite{kahlhoefer2016,deramo2016}
 
@@ -207,6 +247,8 @@ We propagate the Planck measurement by solving again at $\Omega_\chi h^2=0.1176$
 The top-quark coupling also produces a dark pair in association with a top-quark pair. We estimate the expected sensitivity of the CMS all-hadronic $0\ell2b$ category at $\sqrt{s}=13$ TeV with $138~\mathrm{fb}^{-1}$ \cite{cmstop}. This extends the truth-level top-pair discussion to reconstructed events on an on-shell grid. The off-shell rates and exploratory single-top estimates are given in Appendix C.
 
 \subsection{Physical grid and signal projection}
+
+The primary top-pair scan uses $20\le M_V\le200$ GeV, $0.1\le g_t\le\sqrt{4\pi}$, and $0<g_\chi\le\sqrt{4\pi}$. The dark mass is solved in $8~\mathrm{GeV}\le m_\chi\le\min(47.8~\mathrm{GeV},M_V/2)$. Retained roots satisfy $\Gamma_V/M_V<0.03$ and $M_V-m_1-m_2\ge5\Gamma_V$. These coupling bounds define the scan; the largest couplings require higher-order uncertainty estimates. The supplementary monojet grid has different bounds, specified in Appendix A.
 
 We use the mass-weighted quark couplings and the same reference truth-level yield of 1.12044 events in the $5.4$--$269.9$ keV recoil window. The top-pair grid uses tree-level recoil matching with a Helm form factor \cite{engel1991}, $f_2=0.5$, and $\Delta m=1$ MeV. The supplementary monojet prescription differs in its nuclear form factor and finite photon-mixing term (Appendix A). The two grids implement the same reference yield without defining an identical point-by-point parameter slice.
 
