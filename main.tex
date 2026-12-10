@@ -1,8 +1,18 @@
 \documentclass[aps,prd,reprint,superscriptaddress,longbibliography,floatfix]{revtex4-2}
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
+\usepackage{capt-of}
 \usepackage[hidelinks]{hyperref}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{12pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpsep}{12pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
 \begin{document}
+\raggedbottom
 \title{Xenon recoils and top-pair missing-momentum sensitivity to exothermic pseudo-Dirac dark matter}
 \author{Xingrui Du}
 \author{Yue Ying}
@@ -175,8 +185,10 @@ and S2 signals from 1710 events in its science sample
 At fixed dark mass and splitting, the contact-limit yield is proportional to $f_2\kappa^2$, where $\kappa=g_tg_\chi/M_V^2$. We impose
 
 \begin{equation}
-N_{\rm ROI}^{\rm truth}(m_\chi,M_V,g_t,g_\chi)=N_0=1.12044,
-\qquad g_\chi=\frac{M_V^2}{g_t}\kappa_{\rm LZ}(m_\chi).
+\begin{aligned}
+N_{\rm ROI}^{\rm truth}(m_\chi,M_V,g_t,g_\chi)&=N_0=1.12044,\\
+g_\chi&=\frac{M_V^2}{g_t}\kappa_{\rm LZ}(m_\chi).
+\end{aligned}
 \end{equation}
 
 This is a reference-rate matching condition inspired by the LZ candidate. It does not define an LZ confidence region or require that every rate-matched spectrum peak at 248 keV. In particular, the low dark masses retained in part of the grid require a separate spectral assessment before interpreting the candidate energy. The collider upper limits below are conditional on this rate-matched slice and the thermal-abundance assumption. Appendix B discusses photon matching and the present excited fraction.
@@ -241,6 +253,20 @@ Holding the product fixed therefore does not in general fix the abundance. At ea
 
 We propagate the Planck measurement by solving again at $\Omega_\chi h^2=0.1176$ and 0.1224. The resulting changes in the top-pair signal are reported with the main results. The endpoint test probes abundance uncertainty at fixed reference recoil yield; it does not profile over that yield or the late-time excited fraction.
 
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth,height=0.40\textheight,keepaspectratio]{figures/fig2_recoil_3sigma.png}
+\caption{Median expected 95\% CL signal-strength limits from the all-hadronic top-pair recast in the low-coupling region, $40\le M_V\le120$ GeV and $0.10\le g_t\le0.25$. Warm (cool) colors denote $\mu_{95}<1$ ($\mu_{95}>1$). The solid black curve marks $\mu_{95}=1$, and the dashed green curve marks the $3\sigma$ LZ recoil-compatibility contour. Gray denotes parameter coordinates with no admissible solution. The recoil contour is shown for comparison with the expected collider sensitivity, not as a combined statistical limit.}
+\label{fig:ttbar_map}
+\end{figure*}
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{figures/fig4_v10.png}
+\caption{Generated hadronic signal cross section (left axis) and invisible branching fraction (right axis) for four mediator masses. Vertical lines mark the nominal unity crossings of the expected limit. The high-coupling boundary depends on the selected yield and the missing-momentum template.}
+\label{fig:ttbar_visible}
+\end{figure*}
+
 \section{Top-pair signal and statistical method}
 \label{sec:ttbar_recast}
 
@@ -265,66 +291,28 @@ We veto electrons and muons with $p_T>10$ GeV and $|\eta|<2.4$ and require at le
 We use the 15 bins of the published post-fit $p_T^{\rm miss}$ projection, with 20 GeV bins from 250 to 530 GeV and an overflow bin. The full CMS analysis combines signal and control regions across several lepton categories. We use one category and take its published post-fit background yields $b_i$ as the background-only Asimov data, $n_i=b_i$. A coherent Gaussian normalization nuisance $\theta$, with width $w=0.03198$, gives
 
 \begin{equation}
--2\ln L(\mu,\theta)=2\sum_{i=1}^{15}
-\left[\nu_i-n_i\ln\nu_i\right]+\left(\frac{\theta}{w}\right)^2,
-\qquad \nu_i=b_i(1+\theta)+\mu s_i.
+\begin{aligned}
+-2\ln L(\mu,\theta)&=2\sum_{i=1}^{15}\left[\nu_i-n_i\ln\nu_i\right]+\left(\frac{\theta}{w}\right)^2,\\
+\nu_i&=b_i(1+\theta)+\mu s_i.
+\end{aligned}
 \end{equation}
 
 Here $s_i$ is the signal yield in bin $i$. We profile $\theta$ and solve $\mathrm{CL}_s=0.05$ for the median expected upper limit $\mu_{95}$. The post-fit inputs and the approximate background covariance limit this interpretation to expected sensitivity. We do not fit the observed counts or combine the likelihood with the monojet analysis.
+
+
 
 \section{Expected sensitivity and stability}
 \label{sec:ttbar_results}
 
 \subsection{Sensitive region and coupling dependence}
 
-\begin{figure*}[!t]
-\centering
-\includegraphics[width=\textwidth,height=0.40\textheight,keepaspectratio]{figures/fig2_recoil_3sigma.png}
-\caption{Median expected 95\% CL signal-strength limits from the all-hadronic top-pair recast in the low-coupling region, $40\le M_V\le120$ GeV and $0.10\le g_t\le0.25$. Warm (cool) colors denote $\mu_{95}<1$ ($\mu_{95}>1$). The solid black curve marks $\mu_{95}=1$, and the dashed green curve marks the $3\sigma$ LZ recoil-compatibility contour. Gray denotes parameter coordinates with no admissible solution. The recoil contour is shown for comparison with the expected collider sensitivity, not as a combined statistical limit.}
-\label{fig:ttbar_map}
-\end{figure*}
 
-The median expected limit falls below unity at 381 of the 470 sampled points, including all sampled points with $M_V\ge100$ GeV. Between 50 and 90 GeV the lower boundary lies near $g_t=0.17$. At 30 and 40 GeV the limit rises above unity again near $g_t=2.7$ and 3.0, respectively. The single nominal crossing at 20 GeV is within the template Monte Carlo uncertainty.
 
-\begin{table*}[tbp]
-\caption{Sampled top-pair points and median expected limits on the retained on-shell branch.}
-\begin{ruledtabular}
-\begin{tabular}{rrrr}
-$M_V$ [GeV] & Sampled points & Expected $\mu_{95}<1$ & Expected $\mu_{95}$ range \\
-\hline
-20 & 44 & 1 & 0.938 to $>60$ \\
-30 & 44 & 34 & 0.099--2.93 \\
-40 & 44 & 36 & 0.105--3.21 \\
-50 & 44 & 37 & 0.085--2.58 \\
-60 & 44 & 38 & 0.055--3.11 \\
-70 & 44 & 37 & 0.031--2.67 \\
-80 & 43 & 37 & 0.023--2.70 \\
-90 & 38 & 36 & 0.017--1.05 \\
-100 & 34 & 34 & 0.011--0.61 \\
-120 & 27 & 27 & 0.007--0.20 \\
-140 & 22 & 22 & 0.005--0.10 \\
-160 & 17 & 17 & 0.003--0.04 \\
-180 & 14 & 14 & 0.004--0.03 \\
-200 & 11 & 11 & 0.003--0.02 \\
-\end{tabular}
-\end{ruledtabular}
-\end{table*}
+Figure~\ref{fig:ttbar_map} shows the low-coupling boundary of the expected top-pair sensitivity. Between 50 and 90 GeV this boundary lies near $g_t=0.17$. Across the full scan, the median expected limit falls below unity at 381 of the 470 retained points, including all sampled points with $M_V\ge100$ GeV. Detailed coupling scans and the sampled-point counts are given in Appendix~\ref{sec:ttbar_coupling_details}.
 
-At low coupling, the production rate falls and the expected limit weakens. At large coupling, the quark width can reduce the invisible branching fraction enough to reverse this trend. The selected yield depends on both the cross section and the acceptance. At 30 and 40 GeV the turnover takes the yield below the level needed for the expected limit to reach unity. At 50 GeV the higher selection efficiency keeps the expected limit below unity at the largest scanned coupling.
+At larger $g_t$, the growing quark width can reduce the invisible branching fraction and offset the increase in production. Figure~\ref{fig:ttbar_visible} illustrates this competition; the selected yield also depends on the acceptance.
 
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=\linewidth]{figures/fig3_v10.png}
-\caption{Median expected upper limits as a function of the top-quark coupling at six mediator masses. The dashed line marks unity. Open markers indicate points beyond the numerical scan cap of 60.}
-\label{fig:ttbar_curves}
-\end{figure}
 
-\begin{figure*}[tbp]
-\centering
-\includegraphics[width=\linewidth]{figures/fig4_v10.png}
-\caption{Generated hadronic signal cross section (left axis) and invisible branching fraction (right axis) for four mediator masses. Vertical lines mark the nominal unity crossings of the expected limit. The high-coupling boundary depends on the selected yield and the missing-momentum template.}
-\label{fig:ttbar_visible}
-\end{figure*}
 
 \subsection{Template, scale, and abundance tests}
 
@@ -350,8 +338,6 @@ templates, numerical scans, and reproduction instructions are available
 at \url{https://github.com/Jim11451/lz_paper}, with the earlier archived version
 \href{https://github.com/Jim11451/lz_paper/tree/reproducibility-2026.11.19}{\texttt{reproducibility-2026.11.19}}.
 
-\clearpage
 \input{appendices}
-\clearpage
 \bibliography{references}
 \end{document}

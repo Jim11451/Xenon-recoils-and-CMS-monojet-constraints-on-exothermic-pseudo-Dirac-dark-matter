@@ -31,8 +31,9 @@ The signal covariance contains finite-template counting correlations, integratio
 
 Reference templates give 208 expected and 151 observed sampled points with $\mu_{95}<1$; the lowest sampled mediator masses are 92 and 104 GeV. The smallest observed reference-template limit is 0.181 at $(M_V,g_t)=(200\,\mathrm{GeV},\sqrt{4\pi})$. The following three reference benchmarks remain below unity under the prescribed yield variations.
 
-\begin{table*}[tbp]
-\caption{Supplementary monojet benchmarks and their reference-template limits.}
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
+\captionof{table}{Supplementary monojet benchmarks and their reference-template limits.}
 \label{tab:benchmarks}
 \begin{ruledtabular}
 \begin{tabular}{rrrrr}
@@ -43,14 +44,17 @@ $M_V$ [GeV] & $g_t$ & Expected $\mu_{95}$ & Observed $\mu_{95}$ & Observed, $r=0
 190.4 & 3.545 & 0.219 & 0.273 & 0.270--0.277 \\
 \end{tabular}
 \end{ruledtabular}
-\end{table*}
+\end{minipage}
+\end{widetext}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/04_cms_central_plane.png}
-\caption{Expected and observed CMS monojet 95\% confidence-level limits on the unique branch satisfying the recoil-yield, central-abundance, and narrow-width conditions. The black contour marks $\mu_{95}=1$. Gray denotes coordinates with no unique in-scope solution.}
+\captionof{figure}{Expected and observed CMS monojet 95\% confidence-level limits on the unique branch satisfying the recoil-yield, central-abundance, and narrow-width conditions. The black contour marks $\mu_{95}=1$. Gray denotes coordinates with no unique in-scope solution.}
 \label{fig:exclusion}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 At the representative points tested, changing the Planck target by $\pm2\sigma$ changes the median expected limit by at most 0.44\%. The yield test $r=0.75$--1.25 changes it by at most 9.4\%; reducing $f_2$ to 0.45 or 0.30 changes it by up to 3.0\% or 12.8\%. The tested $|d_\gamma(0)|\le7\times10^{-6}$ variation changes it by at most 2.8\%. These are monojet checks on its own grid, not uncertainty estimates for the primary top-pair map. At $r=2$, the three benchmark observed limits remain below unity at 0.507, 0.310, and 0.265. A lower-coupling 150.4 GeV point remains above unity, and some low-abundance roots disappear at the dark-coupling scan boundary.
 
@@ -59,30 +63,36 @@ At the representative points tested, changing the Planck target by $\pm2\sigma$ 
 
 Using official CMS vector templates, the reconstructed expected and observed mediator mass boundaries are 2.208 and 1.941 TeV, compared with official values of 2.198 and 1.957 TeV. Individual observed limits disagree more at low mass. This checks the statistical reconstruction using official templates. \cite{cmsmonojet,cmssignal}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/c01_cms_benchmark_limits.png}
-\caption{Comparison of limits obtained using official CMS signal templates. For scalar and pseudoscalar benchmarks between 50 and 800 GeV, the expected limits from the 66-bin fit differ from the published combination by at most about $9\%$. The largest difference in observed limits is about $48\%$. The mass boundaries provide a separate check of the overall reach for the official vector benchmark. \cite{cmsmonojet,cmssignal}}
+\captionof{figure}{Comparison of limits obtained using official CMS signal templates. For scalar and pseudoscalar benchmarks between 50 and 800 GeV, the expected limits from the 66-bin fit differ from the published combination by at most about $9\%$. The largest difference in observed limits is about $48\%$. The mass boundaries provide a separate check of the overall reach for the official vector benchmark. \cite{cmsmonojet,cmssignal}}
 \label{fig:cms_official}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 Independent LO plus Delphes simulation gives 62.9\% of the official 2017 100 GeV vector signal yield. The independent and official samples differ in generation and reconstruction settings. The discrepancy limits validation of absolute acceptance, including heavy-flavor-related selections, and remains relevant to the inferred exclusion boundary.
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/c03_cms_vector_100.png}
-\caption{Cutflow and MET spectrum for the 100 GeV CMS vector benchmark. Comparison of independent LO event generation and fast detector simulation with official CMS vector benchmarks. For the 100 GeV benchmark in 2017, the efficiency after the MET cut is $76.91\%$ for CMS and $77.76\%$ in our simulation. The absolute QCD signal yield in our simulation is 0.629 times the CMS yield. The two samples use different generator and reconstruction settings, including NLO matching in the official sample. We compare the normalized shapes and the absolute yields separately. \cite{cmscutflow}}
+\captionof{figure}{Cutflow and MET spectrum for the 100 GeV CMS vector benchmark. Comparison of independent LO event generation and fast detector simulation with official CMS vector benchmarks. For the 100 GeV benchmark in 2017, the efficiency after the MET cut is $76.91\%$ for CMS and $77.76\%$ in our simulation. The absolute QCD signal yield in our simulation is 0.629 times the CMS yield. The two samples use different generator and reconstruction settings, including NLO matching in the official sample. We compare the normalized shapes and the absolute yields separately. \cite{cmscutflow}}
 \label{fig:cms_100}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 Independent loop replicas and stratified tail samples test three sensitive nodes. The templates agree within about 1.7 Monte Carlo standard deviations in the key bins and combined high-MET intervals. Across the tested templates and yield targets, all three exclusion decisions persist, with a largest observed limit of 0.680. However, pooled-template limits at 150.4 and 190.4 GeV are about 31\% and 27\% below the reference values, respectively. Replacing the relevant mass templates changes the full-grid counts to 199 expected and 162 observed sampled points below unity, while the lowest sampled masses remain 92 and 104 GeV. Finite-template and acceptance effects therefore remain material to numerical contours.
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/c06_three_template_replicas.png}
-\caption{Independent loop-template replicas and pooled templates at the three sensitive monojet benchmarks. The upper panels compare the fitted limits. The lower panels compare yields in the combined MET intervals, with Monte Carlo uncertainty bars.}
+\captionof{figure}{Independent loop-template replicas and pooled templates at the three sensitive monojet benchmarks. The upper panels compare the fitted limits. The lower panels compare yields in the combined MET intervals, with Monte Carlo uncertainty bars.}
 \label{fig:independent_samples}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 \section{Recoil matching and late-state assumptions}
 \label{sec:matching}
@@ -102,12 +112,14 @@ Photon kinetic mixing adds an electromagnetic-current coupling. We define $d_\ga
 
 With a common Helm form factor, the nuclear charge shifts by $g_tZ[d_\gamma(0)+\delta d_{cbt}(-q^2)]$. For $^{131}$Xe, $Q_A/g_t\simeq8.05\times10^{-3}$, so cancellation occurs near $d_\gamma(0)=-1.49\times10^{-4}$. At 35 GeV and zero matching input, the retained finite spacelike term reduces the integrated rate by about 0.077\%. Varying the matching input to $\mp7\times10^{-6}$ changes the fixed-coupling rate to 0.908 or 1.095 times the tree result, requiring $\kappa/\kappa_0=1.050$ or 0.956. Near cancellation this ratio reaches about 56.5. These matching checks motivate stating the prescription separately for the two collider grids. \cite{deramo2016,forner2026}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/06_matching_and_spectra.png}
-\caption{The left panel shows how photon mixing changes the coupling required to match the yield. The right panel compares spectra with the same integrated truth-level yield. After Gaussian smoothing with a width of 32.5 keV, the signal densities near 248 keV at $m_\chi=20,35,44$ GeV are approximately $2.75\times10^{-4}$, $4.54\times10^{-3}$, and $6.98\times10^{-3}$ events/keV. The energy-spectrum approximation uses Gaussian smoothing alone. The LZ S1/S2 response and backgrounds enter an event-level analysis.}
+\captionof{figure}{The left panel shows how photon mixing changes the coupling required to match the yield. The right panel compares spectra with the same integrated truth-level yield. After Gaussian smoothing with a width of 32.5 keV, the signal densities near 248 keV at $m_\chi=20,35,44$ GeV are approximately $2.75\times10^{-4}$, $4.54\times10^{-3}$, and $6.98\times10^{-3}$ events/keV. The energy-spectrum approximation uses Gaussian smoothing alone. The LZ S1/S2 response and backgrounds enter an event-level analysis.}
 \label{fig:mixing}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 \subsection{Present excited fraction}
 
@@ -120,12 +132,14 @@ The main scan fixes $f_2=0.5$. After freeze-out, conversion is modeled by
 
 Born contact-scattering estimates with varied kinetic-decoupling assumptions give a minimum near 0.45 at the tested on-shell benchmarks and about 0.30 at some off-shell benchmarks, assuming additional decay is suppressed. The 1 MeV splitting closes the electron-pair decay channel; independent $V$--$Z$ mixing or a transition dipole can alter the excited-state lifetime. These calculations define thermal-history benchmarks, not a determination of $f_2$ across the full top-pair grid. The top-pair abundance-endpoint tests keep $f_2$ fixed. \cite{gemmell2026,carrillo2022}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/a03_excited_fraction.png}
-\caption{The conversion $\chi_2\chi_2\leftrightarrow\chi_1\chi_1$ can change the excited-state fraction after chemical freeze-out. In the standard thermal histories tested, with additional decay suppressed and the Standard Model bath included, the minimum at the on-shell benchmarks is $f_2\simeq0.45$ and falls to about $0.30$ at some off-shell benchmarks. The splitting $\Delta m<2m_e$ closes the electron-pair decay channel. Independent $V$--$Z$ mixing or a transition dipole can still affect the lifetime. \cite{gemmell2026,carrillo2022}}
+\captionof{figure}{The conversion $\chi_2\chi_2\leftrightarrow\chi_1\chi_1$ can change the excited-state fraction after chemical freeze-out. In the standard thermal histories tested, with additional decay suppressed and the Standard Model bath included, the minimum at the on-shell benchmarks is $f_2\simeq0.45$ and falls to about $0.30$ at some off-shell benchmarks. The splitting $\Delta m<2m_e$ closes the electron-pair decay channel. Independent $V$--$Z$ mixing or a transition dipole can still affect the lifetime. \cite{gemmell2026,carrillo2022}}
 \label{fig:fraction}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 \section{Off-shell and single-top checks}
 \label{sec:top}
@@ -134,30 +148,81 @@ At the same $(M_V,g_t)$, the yield and abundance equations can admit more than o
 
 At three off-shell benchmarks with mediator masses 30, 46, and 60 GeV, full matrix elements with truth $p_T^{\rm miss}>250$ GeV give top-pair cross sections of 0.033, 0.041, and 1.13 fb. These truth-level rates do not define an off-shell exclusion; top decays, reconstruction, and an appropriate likelihood would be needed. \cite{cmstop}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/d01_light_top_branches.png}
-\caption{Independent low-mass scan with tree-level yield matching. Colors identify the relic branches found within the Planck $\pm2\sigma$ band. Purple indicates that both on-shell and off-shell solutions are present.}
+\captionof{figure}{Independent low-mass scan with tree-level yield matching. Colors identify the relic branches found within the Planck $\pm2\sigma$ band. Purple indicates that both on-shell and off-shell solutions are present.}
 \label{fig:low_mass}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 The exploratory single-top calculation uses the 15-bin CMS AH $1b\,1\mathrm{FJ}$ projection with diagonal background uncertainties, truth cuts, simplified top decays, and approximate $b$ tagging. At $(M_V,g_t)=(60\,\mathrm{GeV},0.399)$, partonic-energy cuts $\sqrt{\hat s}<1.5,1.0,0.75$ TeV give median expected limits of 0.052, 0.337, and 3.43. This strong variation reflects the sensitivity of longitudinal charged-current amplitudes to electroweak cancellations with unequal top and bottom vector couplings. It limits the result to an exploratory estimate and is not used in the primary sensitivity map. \cite{kahlhoefer2016,cmstop,cmsahdata}
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/08_top_branches_and_energy.png}
-\caption{The left panel shows $M_V-m_1-m_2$ at representative central relic solutions. The right panel shows how the expected single-top sensitivity varies with the partonic-energy cut for on-shell solutions. The charged weak current connects top and bottom quarks with different $V$ couplings, so the high-energy behavior of longitudinal weak-boson amplitudes depends on cancellations in the electroweak completion. Varying the cut probes that dependence. Missing markers at 0.75 TeV indicate samples for which the approximate likelihood gives no finite limit.}
+\captionof{figure}{The left panel shows $M_V-m_1-m_2$ at representative central relic solutions. The right panel shows how the expected single-top sensitivity varies with the partonic-energy cut for on-shell solutions. The charged weak current connects top and bottom quarks with different $V$ couplings, so the high-energy behavior of longitudinal weak-boson amplitudes depends on cancellations in the electroweak completion. Varying the cut probes that dependence. Missing markers at 0.75 TeV indicate samples for which the approximate likelihood gives no finite limit.}
 \label{fig:single_top_cut}
-\end{figure*}
+\end{minipage}
+\end{widetext}
 
 \section{Solved top-pair parameters}
 \label{sec:ttbar_grid_details}
 
 Figure~\ref{fig:ttbar_grid} shows the dark masses and transition couplings obtained from the reference recoil-yield and central thermal-abundance conditions on the retained on-shell branch used in Sec.~\ref{sec:ttbar_recast}.
 
-\begin{figure*}[tbp]
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
 \centering
 \includegraphics[width=\linewidth]{figures/fig1_v10.png}
-\caption{On-shell top-pair grid after the recoil-yield, central-abundance, and narrow-width requirements. The left panel shows dark matter mass versus mediator mass, colored by the dark coupling. The right panel shows the dark coupling versus dark matter mass, colored by mediator mass. The line in the left panel marks the approximate invisible-decay threshold.}
+\captionof{figure}{On-shell top-pair grid after the recoil-yield, central-abundance, and narrow-width requirements. The left panel shows dark matter mass versus mediator mass, colored by the dark coupling. The right panel shows the dark coupling versus dark matter mass, colored by mediator mass. The line in the left panel marks the approximate invisible-decay threshold.}
 \label{fig:ttbar_grid}
-\end{figure*}
+\end{minipage}
+\end{widetext}
+
+\clearpage
+\section{Top-pair coupling scans}
+\label{sec:ttbar_coupling_details}
+
+Figure~\ref{fig:ttbar_curves} resolves the coupling dependence summarized in Sec.~\ref{sec:ttbar_results}.
+
+The median expected limit falls below unity at 381 of the 470 sampled points, including all sampled points with $M_V\ge100$ GeV. Between 50 and 90 GeV the lower boundary lies near $g_t=0.17$. At 30 and 40 GeV the limit rises above unity again near $g_t=2.7$ and 3.0, respectively. The single nominal crossing at 20 GeV is within the template Monte Carlo uncertainty.
+
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
+\captionof{table}{Sampled top-pair points and median expected limits on the retained on-shell branch.}
+\begin{ruledtabular}
+\begin{tabular}{rrrr}
+$M_V$ [GeV] & Sampled points & Expected $\mu_{95}<1$ & Expected $\mu_{95}$ range \\
+\hline
+20 & 44 & 1 & 0.938 to $>60$ \\
+30 & 44 & 34 & 0.099--2.93 \\
+40 & 44 & 36 & 0.105--3.21 \\
+50 & 44 & 37 & 0.085--2.58 \\
+60 & 44 & 38 & 0.055--3.11 \\
+70 & 44 & 37 & 0.031--2.67 \\
+80 & 43 & 37 & 0.023--2.70 \\
+90 & 38 & 36 & 0.017--1.05 \\
+100 & 34 & 34 & 0.011--0.61 \\
+120 & 27 & 27 & 0.007--0.20 \\
+140 & 22 & 22 & 0.005--0.10 \\
+160 & 17 & 17 & 0.003--0.04 \\
+180 & 14 & 14 & 0.004--0.03 \\
+200 & 11 & 11 & 0.003--0.02 \\
+\end{tabular}
+\end{ruledtabular}
+\end{minipage}
+\end{widetext}
+
+At low coupling, the production rate falls and the expected limit weakens. At large coupling, the quark width can reduce the invisible branching fraction enough to reverse this trend. The selected yield depends on both the cross section and the acceptance. At 30 and 40 GeV the turnover takes the yield below the level needed for the expected limit to reach unity. At 50 GeV the higher selection efficiency keeps the expected limit below unity at the largest scanned coupling.
+
+\begin{widetext}
+\noindent\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=0.72\textwidth]{figures/fig3_v10.png}
+\captionof{figure}{Median expected upper limits as a function of the top-quark coupling at six mediator masses. The dashed line marks unity. Open markers indicate points beyond the numerical scan cap of 60.}
+\label{fig:ttbar_curves}
+\end{minipage}
+\end{widetext}
