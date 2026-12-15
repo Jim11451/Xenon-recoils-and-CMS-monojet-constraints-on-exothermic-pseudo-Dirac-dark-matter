@@ -26,7 +26,7 @@
 \affiliation{Xi'an University of Architecture and Technology, Xi'an, China}
 
 \begin{abstract}
-We study whether top-pair production with missing transverse momentum can probe an exothermic pseudo-Dirac dark matter model motivated by the high-energy xenon recoil candidate reported by LUX-ZEPLIN. A vector mediator couples to quarks in proportion to their masses, linking the light-quark recoil amplitude to tree-level top-associated production. We match a reference truth-level recoil yield and solve for the dark matter mass and coupling that reproduce the central Planck abundance. An all-hadronic CMS-inspired recast with 15 missing-momentum bins gives median expected signal-strength limits below unity at 381 of 470 sampled on-shell points, including all retained points with mediator masses of at least 100 GeV. At low mediator masses, the invisible branching fraction produces a turnover at large top coupling. Template statistics remove the single nominal crossing at 20 GeV, while tested scale variations shift the limits by up to about 30\%. These results identify a region of strong expected sensitivity under a simplified post-fit background model. A supplementary monojet analysis and its validation are presented in the appendices.
+We study the collider implications of an exothermic pseudo-Dirac dark matter model motivated by the 248 keV xenon recoil candidate reported by LUX-ZEPLIN. A vector mediator couples to quarks in proportion to their masses. This choice connects the light-quark contribution to nuclear scattering with production in association with a top-quark pair. We fix the xenon recoil yield to a reference value and solve for the dark matter mass and coupling at the central Planck abundance. We then recast the CMS all-hadronic search for top quarks and missing transverse momentum. For mediator masses of 50--100 GeV, the lower edge of the observed exclusion lies at top couplings of about 0.33--0.39. At 50 GeV the exclusion ends near 1.65 as the invisible branching fraction falls. Of the 338 sampled on-shell points that also pass a one-sided recoil-energy compatibility test, 243 have an observed 95\% confidence-level upper limit below the predicted signal strength in our recast.
 \end{abstract}
 \maketitle
 
@@ -60,19 +60,7 @@ whose invisible two-body decay is closed. \cite{du2026} We focus on
 lighter mediators with open invisible decays and test them through
 $t\bar t+\mathrm{MET}$, where MET denotes missing transverse momentum.
 
-At each mediator mass and top coupling, we solve the reference
-recoil-yield and thermal-abundance conditions for the dark matter mass
-and transition coupling. We estimate the median expected sensitivity
-of the CMS all-hadronic $t\bar t+\mathrm{MET}$ category on the resulting
-on-shell branch, using a 15-bin approximation to its missing-momentum
-projection. For light mediators, a decreasing invisible branching
-fraction can offset the increase in the production rate and weaken
-the sensitivity at large top coupling. We examine this turnover and
-the dependence on template statistics, the thermal-abundance
-measurement, and perturbative scales. The supplementary monojet
-analysis uses a separate physical grid and a different public
-likelihood input; its methods, limits, and validation are collected
-in Appendix A. The two channels are not statistically combined.
+At each mediator mass and top coupling, we use the reference recoil yield and the thermal abundance to determine the dark matter mass and transition coupling. We then ask which of these solutions predict a top-pair signal large enough to conflict with the CMS data. The answer depends on how the invisible branching fraction changes along the thermal solution. For a light mediator, increasing the top coupling can eventually suppress the missing-momentum signal. We study this turnover with the all-hadronic search and compare the recast with published CMS benchmarks in Appendix~\ref{sec:ttbar_validation}. Appendix~A presents an independent monojet analysis on a separate parameter grid.
 
 \section{Effective model}
 \label{sec:model}
@@ -191,7 +179,7 @@ g_\chi&=\frac{M_V^2}{g_t}\kappa_{\rm LZ}(m_\chi).
 \end{aligned}
 \end{equation}
 
-This is a reference-rate matching condition inspired by the LZ candidate. It does not define an LZ confidence region or require that every rate-matched spectrum peak at 248 keV. In particular, the low dark masses retained in part of the grid require a separate spectral assessment before interpreting the candidate energy. The collider upper limits below are conditional on this rate-matched slice and the thermal-abundance assumption. Appendix B discusses photon matching and the present excited fraction.
+Matching the total yield leaves the recoil spectrum sensitive to $m_\chi$. We therefore ask how often a signal event in the reconstructed window of 5.4--269.9 keV would have an energy of at least 248 keV. We convolve the xenon spectrum with a Gaussian of width 32.5 keV, obtained by adding the two quoted 23 keV uncertainties in quadrature. For one-sided $3\sigma$ compatibility, we require at least $1-\Phi(3)=1.35\times10^{-3}$ of the events in the window to lie between 248 and 269.9 keV, where $\Phi$ is the standard normal cumulative distribution. For $\Delta m=1$ MeV this corresponds to $m_\chi\gtrsim18.7$ GeV. Using a width of 23 keV shifts the threshold to 22.3 GeV. The collider fit uses only CMS counts. Appendix~B discusses the excited fraction and photon matching.
 
 \section{Thermal abundance and the on-shell projection}
 \label{sec:abundance}
@@ -251,92 +239,65 @@ The abundance depends on the coupling product and the mediator width. The quark 
 
 Holding the product fixed therefore does not in general fix the abundance. At each $(M_V,g_t)$ we substitute the recoil-matched $g_\chi(m_\chi)$ and search for $\Omega_\chi h^2=0.1200$ on the on-shell branch using the actual couplings and width. Of 616 trial coordinates, 470 pass the root and width criteria, 51 have no root within the search range, and 95 fail the width requirement. The retained masses span 8.42--46.59 GeV. Missing roots are not assigned a collider limit. Other mass branches, including off-shell solutions, are outside this primary projection and are discussed in Appendix C.
 
-We propagate the Planck measurement by solving again at $\Omega_\chi h^2=0.1176$ and 0.1224. The resulting changes in the top-pair signal are reported with the main results. The endpoint test probes abundance uncertainty at fixed reference recoil yield; it does not profile over that yield or the late-time excited fraction.
+Repeating the abundance calculation at $\Omega_\chi h^2=0.1176$ and 0.1224 leaves all 470 central solutions admissible. We use the central solution at each coordinate throughout the collider analysis.
 
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=\textwidth,height=0.40\textheight,keepaspectratio]{figures/fig2_recoil_3sigma.png}
-\caption{Median expected 95\% CL signal-strength limits from the all-hadronic top-pair recast in the low-coupling region, $40\le M_V\le120$ GeV and $0.10\le g_t\le0.25$. Warm (cool) colors denote $\mu_{95}<1$ ($\mu_{95}>1$). The solid black curve marks $\mu_{95}=1$, and the dashed green curve marks the $3\sigma$ LZ recoil-compatibility contour. Gray denotes parameter coordinates with no admissible solution. The recoil contour is shown for comparison with the expected collider sensitivity, not as a combined statistical limit.}
+\includegraphics[width=0.98\textwidth]{figures/ttbar_limits.pdf}
+\caption{All-hadronic $t\bar t+\mathrm{MET}$ recast on the recoil-rate-matched, central-abundance branch. The panels show (a) median expected and (b) observed 95\% CL upper limits on the signal strength. The black contours mark $\mu_{95}=1$. Red cells have $\mu_{95}<1$, blue cells have $\mu_{95}>1$, and gray cells lie outside the retained grid. The colors give the values at the sampled points. Contours interpolate $\log\mu_{95}$ between neighboring points. The full grid is shown before the recoil-energy test.}
 \label{fig:ttbar_map}
-\end{figure*}
-
-\begin{figure*}[tbp]
-\centering
-\includegraphics[width=\textwidth,height=0.45\textheight,keepaspectratio]{figures/fig4_v10.png}
-\caption{Generated hadronic signal cross section (left axis) and invisible branching fraction (right axis) for four mediator masses. Vertical lines mark the nominal unity crossings of the expected limit. The high-coupling boundary depends on the selected yield and the missing-momentum template.}
-\label{fig:ttbar_visible}
 \end{figure*}
 
 \section{Top-pair signal and statistical method}
 \label{sec:ttbar_recast}
 
-The top-quark coupling also produces a dark pair in association with a top-quark pair. We estimate the expected sensitivity of the CMS all-hadronic $0\ell2b$ category at $\sqrt{s}=13$ TeV with $138~\mathrm{fb}^{-1}$ \cite{cmstop}. This extends the truth-level top-pair discussion to reconstructed events on an on-shell grid. The off-shell rates and exploratory single-top estimates are given in Appendix C.
+We recast the all-hadronic (AH) channel of the CMS search for dark matter produced with one or two top quarks at $\sqrt{s}=13$ TeV, using $138~\mathrm{fb}^{-1}$ of data \cite{cmstop,cmsahrelease}. Our signal is $pp\to t\bar t\chi_1\chi_2$ with both top quarks decaying hadronically. Appendix~C discusses off-shell production and single-top processes.
 
-\subsection{Physical grid and signal projection}
+\subsection{Signal samples and event selection}
 
-The primary top-pair scan uses $20\le M_V\le200$ GeV, $0.1\le g_t\le\sqrt{4\pi}$, and $0<g_\chi\le\sqrt{4\pi}$. The dark mass is solved in $8~\mathrm{GeV}\le m_\chi\le\min(47.8~\mathrm{GeV},M_V/2)$. Retained roots satisfy $\Gamma_V/M_V<0.03$ and $M_V-m_1-m_2\ge5\Gamma_V$. These coupling bounds define the scan; the largest couplings require higher-order uncertainty estimates. The supplementary monojet grid has different bounds, specified in Appendix A.
+We scan $20\le M_V\le200$ GeV, $0.1\le g_t\le\sqrt{4\pi}$ and $0<g_\chi\le\sqrt{4\pi}$, solving for $8~\mathrm{GeV}\le m_\chi\le\min(47.8~\mathrm{GeV},M_V/2)$. We require $\Gamma_V/M_V<0.03$ and $M_V-m_1-m_2\ge5\Gamma_V$. Appendix~\ref{sec:ttbar_grid_details} shows the solutions. The upper coupling bound specifies the scan range. Higher-order corrections may be important near this bound.
 
-We use the mass-weighted quark couplings and the same reference truth-level yield of 1.12044 events in the $5.4$--$269.9$ keV recoil window. The top-pair grid uses tree-level recoil matching with a Helm form factor \cite{engel1991}, $f_2=0.5$, and $\Delta m=1$ MeV. The supplementary monojet prescription differs in its nuclear form factor and finite photon-mixing term (Appendix A). The two grids implement the same reference yield without defining an identical point-by-point parameter slice.
+We generate the signal at leading order with MadGraph5\_aMC@NLO, shower the events with Pythia~8 and simulate the detector with Delphes \cite{alwall2014,pythia2022,delphes2014}. The samples contain 8000--20000 events per point, or 8.70 million events in total. For each bin $i$ we predict $s_i=\mathcal L\,\sigma_{\rm had}\,\varepsilon_i$, where $\sigma_{\rm had}$ includes the two hadronic top decays and the invisible final state, and $\varepsilon_i$ is the fraction of generated events passing the selection in that bin.
 
-The solved dark masses and couplings are shown in Appendix~\ref{sec:ttbar_grid_details}, Fig.~\ref{fig:ttbar_grid}. The invisible branching fractions range from $1.7\times10^{-5}$ to unity.
+We require $p_T^{\rm miss}>250$ GeV and at least three jets with $p_T>30$ GeV and $|\eta|<4$. We veto electrons and muons with $p_T>10$ GeV and $|\eta|<2.4$, and tagged hadronic $\tau$ candidates with $p_T>20$ GeV and $|\eta|<2.3$. Each of the two leading jets must be separated from the missing transverse momentum by $\Delta\phi>0.8$. We require $m_T^b>140$ GeV using the highest-$p_T$ tagged central jet, with $|\eta|<2.4$.
 
+We divide events with one central $b$ tag according to whether they contain a forward jet with $2.4<|\eta|<4$. A third region contains events with at least two central $b$ tags and $p_T(j_1)/H_T<0.5$, where $H_T$ sums the transverse momenta of the selected central jets.
 
+\subsection{Signal-strength limits}
 
-\subsection{Signal generation and expected likelihood}
+To reduce fluctuations from finite signal samples, we group the missing-momentum spectrum in each signal region into three bins with edges at 250, 350 and 450 GeV, including overflow in the last bin. We fit these nine counts together with 15 bins in each of the four control regions. We include the contribution of the simulated hadronic signal to the control regions. Other top decay modes are outside the simulated signal sample.
 
-We generate the $pp\to t\bar t\chi_1\chi_2$ signal at leading order with MadGraph5\_aMC@NLO, decay both top quarks hadronically, shower the events with Pythia 8, and apply a CMS-like Delphes detector simulation. We generate $8\times10^3$--$2\times10^4$ events per point, about $8.3\times10^6$ in total. The generated cross section $\sigma_{\rm vis}$ includes the hadronic decays and the invisible decay through the mediator propagator. The signal-region yield is $\mathcal L\,\varepsilon_{\rm SR}\sigma_{\rm vis}$. Selection efficiencies range from $0.66\%$ to $6.59\%$.
+In each bin the Poisson mean is $\mu s_i(\theta)+b_i(\theta)$, where $\theta$ denotes the nuisance parameters. We use the nominal prefit yields and shared background normalizations from the available CMS datacards. Appendix~\ref{sec:ttbar_validation} describes the treatment of the missing shape uncertainties and the benchmark comparisons. We profile $\theta$ and solve $\mathrm{CL}_s=0.05$ for $\mu_{95}$ with the asymptotic prescription of Refs.~\cite{read2002,cowan2011}. We use background-only Asimov counts for the median expected limit and measured counts for the observed limit. A point with $\mu_{95}<1$ is excluded at 95\% CL within this recast.
 
-We veto electrons and muons with $p_T>10$ GeV and $|\eta|<2.4$ and require at least three jets with $p_T>30$ GeV and $|\eta|<2.4$, including at least two $b$ tags. We require $p_T^{\rm miss}>250$ GeV, $p_T(j_1)/H_T<0.5$, $\min\Delta\phi(j_{1,2},p_T^{\rm miss})>0.8$, and $m_T^b>140$ GeV, using the highest-$p_T$ tagged jet for $m_T^b$. The detector model uses parameterized $b$ tagging, a jet radius of 0.5, and no simulated pileup.
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/ttbar_rates.pdf}
+\caption{Hadronic top-pair signal cross section before event selection (left) and invisible branching fraction (right) along the thermal solutions. Each curve starts at the lowest retained $g_t$ for its mediator mass.}
+\label{fig:ttbar_visible}
+\end{figure*}
 
-We use the 15 bins of the published post-fit $p_T^{\rm miss}$ projection, with 20 GeV bins from 250 to 530 GeV and an overflow bin. The full CMS analysis combines signal and control regions across several lepton categories. We use one category and take its published post-fit background yields $b_i$ as the background-only Asimov data, $n_i=b_i$. A coherent Gaussian normalization nuisance $\theta$, with width $w=0.03198$, gives
-
-\begin{equation}
-\begin{aligned}
--2\ln L(\mu,\theta)&=2\sum_{i=1}^{15}\left[\nu_i-n_i\ln\nu_i\right]+\left(\frac{\theta}{w}\right)^2,\\
-\nu_i&=b_i(1+\theta)+\mu s_i.
-\end{aligned}
-\end{equation}
-
-Here $s_i$ is the signal yield in bin $i$. We profile $\theta$ and solve $\mathrm{CL}_s=0.05$ for the median expected upper limit $\mu_{95}$. The post-fit inputs and the approximate background covariance limit this interpretation to expected sensitivity. We do not fit the observed counts or combine the likelihood with the monojet analysis.
-
-
-
-\section{Expected sensitivity and stability}
+\section{Collider limits on the thermal solutions}
 \label{sec:ttbar_results}
 
-\subsection{Sensitive region and coupling dependence}
+Figure~\ref{fig:ttbar_map} shows the expected and observed limits across the 470 retained solutions. The observed limit falls below unity at 269 points. Of the 338 points that also pass the recoil-energy test, 243 lie in the observed exclusion. The remaining 26 excluded points belong to the 30 and 40 GeV columns, where the recoil spectrum places too little weight near the candidate energy. At 20 GeV the smallest observed upper limit is 5.12.
 
+For $M_V=50$--100 GeV, the first observed crossing occurs at $g_t\simeq0.33$--0.39. At 50 GeV the signal is excluded for approximately $0.38<g_t<1.65$. At 60 GeV this interval widens to $0.36<g_t<2.47$. For $M_V=120$--200 GeV every retained point has $\mu_{95}^{\rm obs}<1$. The lower edge of the colored region at these masses follows the availability of thermal solutions. Appendix~\ref{sec:ttbar_coupling_details} gives the counts and the coupling dependence at fixed mass.
 
+The upper edge of the exclusion at low mass follows from the competition between production and decay (Fig.~\ref{fig:ttbar_visible}). Increasing $g_t$ enhances production of $V$ with a top pair. At the same time, recoil matching favors a smaller $g_\chi$ as $g_t$ increases, while the partial widths to quarks grow. At $M_V=50$ GeV the invisible branching fraction falls from 0.88 at $g_t=0.48$ to $2.3\times10^{-3}$ near $\sqrt{4\pi}$. The hadronic signal cross section consequently falls from 1.07 to 0.15 pb between these two points. The observed upper limit rises from 0.60 to 4.47.
 
-Figure~\ref{fig:ttbar_map} shows the low-coupling boundary of the expected top-pair sensitivity. Between 50 and 90 GeV this boundary lies near $g_t=0.17$. Across the full scan, the median expected limit falls below unity at 381 of the 470 retained points, including all sampled points with $M_V\ge100$ GeV. Detailed coupling scans and the sampled-point counts are given in Appendix~\ref{sec:ttbar_coupling_details}.
-
-At larger $g_t$, the growing quark width can reduce the invisible branching fraction and offset the increase in production. Figure~\ref{fig:ttbar_visible} illustrates this competition; the selected yield also depends on the acceptance.
-
-
-
-\subsection{Template, scale, and abundance tests}
-
-We propagate template statistics at all 132 sampled points with $M_V=20$--40 GeV. Requiring $\mu_{95}+2\sigma_{\rm MC}<1$ changes the counts at 20, 30, and 40 GeV from 1, 34, and 36 to 0, 32, and 32. The renormalization- and factorization-scale envelope tested at three representative points shifts the expected limits by $-29\%$ to $+28\%$. This is the largest theory variation tested.
-
-We solve the relic equation again at $\Omega_\chi h^2=0.1176$ and 0.1224. All 470 central points remain admissible at both edges. Rescaling the signal by the change in invisible branching fraction shifts the median limit by $0.02\%$. One point crosses unity, by $0.05\%$, within its template statistical uncertainty. Dedicated endpoint samples at four nodes give efficiencies consistent with the central samples within their statistical precision. The endpoint simulations directly test those four nodes.
+The expected and observed limits select the same points on this grid. Their ratio $\mu_{95}^{\rm obs}/\mu_{95}^{\rm exp}$ ranges from 0.865 to 1.025. The location of a crossing depends on the background model. For example, increasing the additional background uncertainty from 15\% to 20\% moves the observed limit at $(M_V,g_t)=(80~\mathrm{GeV},0.347)$ from 0.997 to 1.19. At $(140~\mathrm{GeV},0.621)$ the same change moves the limit from 0.42 to 0.51.
 
 \section{Conclusions}
 \label{sec:conclusions}
 
-We have identified substantial expected sensitivity to a recoil-rate-matched, thermally produced pseudo-Dirac dark sector in the all-hadronic top-pair channel. The mass-weighted vector coupling links the light-quark nuclear response to tree-level top-associated production. Within the retained on-shell grid, the median expected limit is below the nominal signal strength at 381 of 470 sampled points, including all retained points with $M_V\ge100$ GeV. The high-coupling turnover at light mediator masses follows the competition between production, invisible branching fraction, and acceptance.
+The mass-weighted vector coupling connects a xenon recoil signal to a collider signature dominated by top-quark production. On the rate-matched thermal branch, the all-hadronic recast probes top couplings as small as about 0.35 for mediator masses of 50--100 GeV. The loss of sensitivity at large coupling for light mediators reflects the falling probability for the mediator to decay invisibly. This gives a finite interval of excluded couplings at 50 and 60 GeV.
 
-The 20 GeV crossing is not stable against template statistics. Perturbative-scale variations of up to about 30\% are larger than the reported median effect of the Planck abundance uncertainty. The limits use one all-hadronic category and a simplified model of a published post-fit background projection, so the main inference is expected sensitivity rather than an observed experimental exclusion. A calibrated observed limit requires suitable independent background constraints and a treatment of the relevant shape uncertainties. The supplementary monojet results in Appendix A provide a separate collider test; a joint analysis would require compatible parameter grids and shared uncertainties.
+The recoil spectrum further restricts the interpretation of the collider result. Under the assumed energy response, the 20--40 GeV columns fail the one-sided recoil-energy test. Of the solutions that pass, 243 of 338 predict a signal above the observed upper limit in our recast. Varying the background uncertainty affects points near the exclusion contour most directly (Appendix~\ref{sec:ttbar_validation}). The monojet limits in Appendix~A provide a separate test on their own grid.
 
 \section*{Data availability}
 \label{data-availability}
 
-The experimental inputs are available through the LUX-ZEPLIN and CMS
-public data releases
-\cite{lzdata,cmscovariance,cmsyields,cmssignal,cmscutflow}. The
-model files, analysis code, public-input snapshots, binned signal
-templates, numerical scans, and reproduction instructions are available
-at \url{https://github.com/Jim11451/lz_paper}, with the earlier archived version
-\href{https://github.com/Jim11451/lz_paper/tree/reproducibility-2026.11.19}{\texttt{reproducibility-2026.11.19}}.
+The LZ and CMS releases provide the experimental distributions and benchmark limits \cite{lzdata,cmsahrelease,cmscovariance,cmsyields,cmssignal,cmscutflow}. The top-pair fit also uses nominal rates and background parameters from CMS datacards shared with the authors. The model files and earlier analysis materials are available at \url{https://github.com/Jim11451/lz_paper}, including the \href{https://github.com/Jim11451/lz_paper/tree/reproducibility-2026.11.19}{archived analysis}.
 
 \input{appendices}
 \bibliography{references}
